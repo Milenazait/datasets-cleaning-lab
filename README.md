@@ -9,6 +9,11 @@ A collaborative repository for practicing data cleaning and exploratory data vis
 - **Titanic** ([titanic_visualization.ipynb](Notebooks/titanic_visualization.ipynb)) — Data cleaning and visualization.
 - **Penguins** ([penguins_visualization.ipynb](Notebooks/penguins_visualization.ipynb)) — Data cleaning and visualization.
 
+## Interactive Dashboard
+
+Explore the cleaned datasets, raw-vs-cleaned Housing comparison, interactive filters, and an exploratory house price estimator visit in [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://datasets-cleaning-lab.streamlit.app/)
+
+
 ## Project Structure
 
 ```text
@@ -23,6 +28,7 @@ A collaborative repository for practicing data cleaning and exploratory data vis
 │   └── processed/
 ├── LICENSE
 ├── README.md
+├── app.py
 └── requirements.txt
 ```
 
